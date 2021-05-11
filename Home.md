@@ -1,5 +1,3 @@
-Welcome to the GLMsingle wiki!
-
 # Basic information
 
 # FAQ
