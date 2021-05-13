@@ -1,5 +1,10 @@
 # Basic information
 
+GLMsingle is introduced and described in the following pre-print:
+  [Allen, E.J., St-Yves, G., Wu, Y., Breedlove, J.L., Dowdle, L.T., Caron, B., Pestilli, F., Charest, I., Hutchinson, J.B., Naselaris, T.*, Kay, K.* A massive 7T fMRI dataset to bridge cognitive and computational neuroscience. bioRxiv (2021)](https://doi.org/10.1101/2021.02.22.432340)
+
+GLMsingle is an analysis technique (algorithm) for obtaining accurate estimates of single-trial beta weights in fMRI data. 
+
 # FAQ
 
 * Noise ceiling as a metric of data quality
