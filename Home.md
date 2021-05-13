@@ -9,6 +9,8 @@ GLMsingle is introduced and described in the following pre-print:
 
 GLMsingle is an analysis technique (algorithm) for obtaining accurate estimates of single-trial beta weights in fMRI data. 
 
+If you have questions or discussion, please use the Discussions feature of this github repository.
+
 # FAQ
 
 * Noise ceiling as a metric of data quality
