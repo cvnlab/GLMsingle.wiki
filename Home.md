@@ -1,3 +1,7 @@
+# News
+
+* We are currently preparing an initial release of GLMsingle, including example scripts and tutorials. Stay tuned.
+
 # Basic information
 
 GLMsingle is introduced and described in the following pre-print:
