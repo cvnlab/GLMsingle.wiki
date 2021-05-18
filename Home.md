@@ -21,4 +21,8 @@ If you have questions or discussion, please use the Discussions feature of this 
 * What statistical factors influence the choice of frac alpha for a given voxel
 * How does R2 start becoming meaningful in b3??
 
-  * the reason that there is a separation between good voxels and crap voxels is due to the ridge regularization --->  with no shrinkage, the single trial GLM is so flexible that it can essentially fit all the variance. By shrinkage, we actually hurt the ability of the GLM to explain variance. this is desired.  
+  * the reason that there is a separation between good voxels and crap voxels is due to the ridge regularization --->  with no shrinkage, the single trial GLM is so flexible that it can essentially fit all the variance. By shrinkage, we actually hurt the ability of the GLM to explain variance. this is desired.
+
+# Things to watch out for
+
+* filenames are the same..
