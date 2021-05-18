@@ -20,6 +20,7 @@ If you have questions or discussion, please use the Discussions feature of this 
 * What are the assumptions/implications of b3 vs. b2?  cross-validation (replicability fo the response across separate trials of an image)
 * What statistical factors influence the choice of frac alpha for a given voxel
 * xvalscheme, when should i use?
+* what is the interpretation of the scale and offset?
 * How does R2 start becoming meaningful in b3??
 
   * the reason that there is a separation between good voxels and crap voxels is due to the ridge regularization --->  with no shrinkage, the single trial GLM is so flexible that it can essentially fit all the variance. By shrinkage, we actually hurt the ability of the GLM to explain variance. this is desired.
