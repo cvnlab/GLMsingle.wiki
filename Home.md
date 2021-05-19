@@ -17,7 +17,7 @@ If you have questions or discussion, please use the Discussions feature of this 
 * Why is z-scoring each voxel’s responses necessary in order to compute NCSNR
 * How much does the interpretability of NCSNR change when you have 3 vs. 4 vs. 5 vs. even more repeats? 
 * Why does ridge regression in particular improve beta estimates, over and above other regularization techniques?
-* What are the assumptions/implications of b3 vs. b2?  cross-validation (replicability fo the response across separate trials of an image)
+* What are the assumptions/implications of b3 vs. b2?  cross-validation (replicability fo the response across separate trials of an image). // the actual effects induced by GLMdenoise and/or RR, the likelihood that those techniques would actually "remove" things you are interested in is very low.   GLMdenoise only does weird noise effects present in noise voxels.  RR only dampens consecutive-trial-to-trial instabilities. ...
 * What statistical factors influence the choice of frac alpha for a given voxel
 * xvalscheme, when should i use?
 * what is the interpretation of the scale and offset?
