@@ -11,6 +11,16 @@ GLMsingle is an analysis technique (an algorithm) for obtaining accurate estimat
 
 If you have questions or discussion points, please use the Discussions feature of this github repository.
 
+# Tips on usage
+
+* What's the deal with sessionindicator?
+
+  * If your experiment wants to analyze/combine data from multiple distinct scan sessions (multiple scanner visits), there is the possibility that after basic pre-processing, there may be substantial abrupt differences in percent BOLD signal change across responses observed on different days. The <sessionindicator> option allows you to tell the code how runs are grouped, and it will internally use this information to z-score responses within sessions in order to better estimate cross-validation performance. This normalization is just done internally (under the hood) and does not propagate to the final outputs.
+
+* Can I exert control over the noise pool voxels?
+
+  * The default behavior is to automatically select noise pool voxels based on passing a simple signal intensity threshold (i.e. a simple mask that ignores out-of-brain voxels) and on having very low amounts of BOLD variance related to the experiment (i.e. a "R^2" threshold). If you want to specifically control the voxels that are used for the noise pool, you can achieve this by setting brainthresh to [99 0] (which allows all voxels to pass the intensity threshold), brainR2 to 100 (which allows potentially all voxels in) and then setting brainexclude to be all voxels that you do NOT want in the noise pool.
+
 # FAQ
 
 * What are the main things that GLMsingle does?
