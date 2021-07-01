@@ -9,7 +9,7 @@ GLMsingle is introduced and described in the following pre-print:
 
 GLMsingle is an analysis technique (an algorithm) for obtaining accurate estimates of single-trial beta weights in fMRI data. 
 
-If you have questions or discussion points, please use the Discussions feature of this github repository.
+If you have questions or discussion points, please use the Discussions feature of this github repository, or alternatively, e-mail Kendrick (kay@umn.edu). If you find a bug, please let us know by raising a Github issue. 
 
 # Tips on usage
 
