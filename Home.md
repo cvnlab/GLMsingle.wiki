@@ -7,6 +7,14 @@ GLMsingle is an analysis technique (an algorithm) for obtaining accurate estimat
 
 If you have questions or discussion points, please use the Discussions feature of this github repository, or alternatively, e-mail Kendrick (kay@umn.edu). If you find a bug, please let us know by raising a Github issue. 
 
+# Example scripts
+
+We provide a number of example scripts that demonstrate usage of GLMsingle. You can browse these example scripts here:
+
+https://htmlpreview.github.io/?https://github.com/kendrickkay/GLMsingle/blob/main/examples/example1.html
+
+https://htmlpreview.github.io/?https://github.com/kendrickkay/GLMsingle/blob/main/examples/example2.html
+
 # Tips on usage
 
 * What's the deal with sessionindicator?
